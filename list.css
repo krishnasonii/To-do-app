@@ -1,0 +1,66 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    width: 100%;
+    background-color: antiquewhite;
+}
+.box{
+    border: 2px solid black;
+    width: 30%;
+    height: 100%;
+    text-align: center;
+    margin-top: 100px;
+    background-color:aquamarine;
+}
+#sub-box{
+    border: 2px solid black;
+    padding: 10px, 15px;
+    background-color:grey;
+    font-size: larger;
+    border: none;
+    cursor: pointer;
+}
+.down-line{
+    margin-top: 10px;
+    text-align: center;
+    height: 30px;
+    width: 180px;
+    border: none;
+    font-size: 15px;
+   
+}
+#bt{
+    cursor: pointer;
+    height: 28px;
+}
+
+.edit{
+    cursor: pointer;
+    color: blue;
+    font-size: 20px;
+    border: 2px solid black;
+    width: 180px;
+    border-radius: 50px;
+    margin-left: 65px;
+    margin-top: 10px;
+    background-color: aqua;
+    margin-bottom: 10px;
+}
+.edit:hover{
+    transform: scale(1.05);
+}
+.dbtn{
+    cursor: pointer;
+    float: right;
+    border-radius: 10px;
+   /*  font-size: 12px; */
+   font-size: 13px;
+   width: 30px;
+   height: 23px;
+  
+    color: red;
+}
